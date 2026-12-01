@@ -157,7 +157,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!114 &5411358389835700907
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170,3 +170,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a19e622e0b0f3864cb7ed4818c8c7569, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  moveAction:
+    m_Name: Move
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 1eb91401-8838-454e-adfb-1bf61f49f7d4
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+    m_Priority: 0
+  rb: {fileID: 0}
+  moveInput: {x: 0, y: 0}
+  moveSpeed: 1
