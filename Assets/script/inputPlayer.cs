@@ -33,9 +33,19 @@ public class inputPlayer : MonoBehaviour
         Move();
     }
 
+    private void clampPosition()
+    {
+              Vector2 downleft = mapmanage.Instance.Map.localBounds.min;
+        Vector2 upright = mapmanage.Instance.Map.localBounds.max;
+        float clampedX = Mathf.Clamp(rb.position.x, downleft.x, upright.x);
+        float clampedY = Mathf.Clamp(rb.position.y, downleft.y, upright.y);
+        rb.position = new Vector2(clampedX, clampedY);
+    }
     private void Move()
     {
         moveInput = moveAction.ReadValue<Vector2>();
         rb.linearVelocity = moveInput * moveSpeed;
+
+        clampPosition();
     }
 }

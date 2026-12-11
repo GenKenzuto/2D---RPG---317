@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5922203568344213455}
   - component: {fileID: 5411358389835700907}
   m_Layer: 0
-  m_Name: player
+  m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -182,4 +182,4 @@ MonoBehaviour:
     m_Priority: 0
   rb: {fileID: 0}
   moveInput: {x: 0, y: 0}
-  moveSpeed: 1
+  moveSpeed: 5
