@@ -119,6 +119,86 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &146864967
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4491677870294291, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: sceneToLoad
+      value: scene01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2574670419978707868, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_Name
+      value: Exit
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -11.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4340981454546654968, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8080812663143693376, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.28
+      objectReference: {fileID: 0}
+    - target: {fileID: 8080812663143693376, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.16
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+--- !u!114 &146864968 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4491677870294291, guid: 0e5b4ca202677f141808b6d7af9ec6be, type: 3}
+  m_PrefabInstance: {fileID: 146864967}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32fb3a017e7cf3542a99beaf85464a3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::areaExit
 --- !u!1 &154866776
 GameObject:
   m_ObjectHideFlags: 0
@@ -10842,6 +10922,14 @@ PrefabInstance:
       propertyPath: playerPrefab
       value: 
       objectReference: {fileID: 6177146718377761171, guid: dcfdb904e10b2cb4aaeec9ef5ad4b0fd, type: 3}
+    - target: {fileID: -9057107308043226215, guid: f41d80a7f6b6cd34c9fc9b219b17699e, type: 3}
+      propertyPath: areaExits.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -9057107308043226215, guid: f41d80a7f6b6cd34c9fc9b219b17699e, type: 3}
+      propertyPath: 'areaExits.Array.data[0]'
+      value: 
+      objectReference: {fileID: 146864968}
     - target: {fileID: 1681854654452890249, guid: f41d80a7f6b6cd34c9fc9b219b17699e, type: 3}
       propertyPath: m_Name
       value: Gamemanager
@@ -10911,3 +10999,4 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 7736259633474247967}
   - {fileID: 154866778}
+  - {fileID: 146864967}

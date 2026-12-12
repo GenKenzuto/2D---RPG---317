@@ -12,6 +12,8 @@ public class mapmanage : MonoBehaviour
 
     [SerializeField] private GameObject playerPrefab;
 
+    [SerializeField] private areaExit[] areaExits;
+    public areaExit[] AreaExits { get { return areaExits; } }
     public static mapmanage Instance;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,7 +28,11 @@ public class mapmanage : MonoBehaviour
                 player = GetPlayer();
                 break;
         }
-        
+        if (Setting.iswarp)
+        {
+            MovePlayerToSpawnPoint();
+        }
+
     }
 
     // Update is called once per frame
@@ -44,5 +50,13 @@ public class mapmanage : MonoBehaviour
     public inputPlayer GetPlayer()
     {
         return FindAnyObjectByType<inputPlayer>();
+    }
+    private void MovePlayerToSpawnPoint()
+    {
+        int id = Setting.interpointid;
+        
+        player.transform.position = areaExits[id].SpawnPosition.transform.position;
+
+        Setting.iswarp = false;
     }
 }
