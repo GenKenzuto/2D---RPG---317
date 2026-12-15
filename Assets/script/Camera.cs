@@ -13,6 +13,7 @@ public class CamaraDetected : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // cam = Camera.main;
         instance = this;
         target = mapmanage.Instance.Player.transform;
     }

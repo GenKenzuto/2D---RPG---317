@@ -15,10 +15,16 @@ public class mapmanage : MonoBehaviour
     [SerializeField] private areaExit[] areaExits;
     public areaExit[] AreaExits { get { return areaExits; } }
     public static mapmanage Instance;
+
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Awake()
+    {
+        Instance = this ;
+    }
     void Start()
     {
-        Instance = this;
+        // Instance = this;
         switch (Setting.newGame)
         {
             case true:
